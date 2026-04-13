@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mon Profil</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #0f0f0f, #1c1c1c);
+    color: white;
+    text-align: center;
+}
+
+.container {
+    padding: 30px;
+}
+
+.profile-img {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    border: 3px solid #ff0050;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+h1 {
+    margin: 10px 0;
+}
+
+.bio {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 25px;
+}
+
+.social-links {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    align-items: center;
+}
+
+.link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+    max-width: 300px;
+    padding: 10px;
+    border-radius: 10px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    color: white;
+}
+
+.link svg {
+    width: 25px;
+    height: 25px;
+    margin-right: 10px;
+}
+
+.link:hover {
+    transform: scale(1.1);
+}
+
+/* Couleurs par réseau social */
+.tiktok { background-color: #69C9D0; color: #fff; }
+.instagram { background: radial-gradient(circle at 30% 107%, #fdf497 0%, #fd5949 45%, #d6249f 60%, #285AEB 90%); color: white; }
+.whatsapp { background-color: #25D366; color: white; }
+.facebook { background-color: #1877F2; color: white; }
+.youtube { background-color: #FF0000; color: white; }
+</style>
+</head>
+<body>
+
+<div class="container">
+    <img src="photo.jpg" class="profile-img">
+    <h1>Boubacar</h1>
+    <p class="bio">Entrepreneur | Digital | Mali 🇲🇱</p>
+
+    <div class="social-links">
+        <!-- TikTok -->
+        <a class="link tiktok" href="https://tiktok.com/@tonprofil" target="_blank">
+            <svg viewBox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                <path fill="#fff" d="M35.74 10.14a12.08 12.08 0 0 1-6.88-2.14v13.45a10.26 10.26 0 1 1-9.37-10.7v4.12a6.14 6.14 0 1 0 6.13 6.12V8.63a12.06 12.06 0 0 0 10.12 1.5v4.01z"/>
+            </svg>
+            TikTok
+        </a>
+
+        <!-- Instagram -->
+        <a class="link instagram" href="https://instagram.com/tonprofil" target="_blank">
+            <svg viewBox="0 0 512 512" xmlns="http://www.w3.org/2000/svg">
+                <linearGradient id="instaGrad" x1="0" y1="0" x2="1" y2="1">
+                    <stop offset="0%" stop-color="#f58529"/>
+                    <stop offset="50%" stop-color="#dd2a7b"/>
+                    <stop offset="100%" stop-color="#8134af"/>
+                </linearGradient>
+                <path fill="url(#instaGrad)" d="M349.33 69.33H162.67C102.29 69.33 54.67 116.95 54.67 177.33v186.67c0 60.38 47.62 108 108 108h186.67c60.38 0 108-47.62 108-108V177.33c0-60.38-47.62-108-108-108zm72 108a21.33 21.33 0 1 1-21.33-21.34A21.34 21.34 0 0 1 421.33 177.33zm-186.67 72a72 72 0 1 1 72-72 72 72 0 0 1-72 72z"/>
+            </svg>
+            Instagram
+        </a>
+
+        <!-- WhatsApp -->
+        <a class="link whatsapp" href="https://wa.me/223XXXXXXXX" target="_blank">
+            <svg viewBox="0 0 448 512" xmlns="http://www.w3.org/2000/svg">
+                <path fill="white" d="M380.9 97.1C339-14.3 218-46.1 120.3 30.5 23 107.1-9.3 228.1 33 342.7L0 512l169.3-33c114.5 42.3 235.5 10 312.1-87.3C494.1 218 462.3 97 380.9 97zM260.1 308.2c-8.2 4.1-49 23.9-56.6 26.6-7.6 2.7-13.2 4-19 1.3-5.8-2.7-31.6-36.7-38.9-49.3-1.1-2-9.4-11.1-9.4-21.9 0-10.8 5.5-15.2 7.5-17.4 1.9-2.2 4.1-5.5 6.1-8.3 2-2.8 2.7-4.7 4.1-7.8 1.3-3.1.6-5.7-.3-8-0.9-2.2-19-45.9-26.1-63.4-6.9-17.5-13.9-15-19-15-5.1 0-11.1-.1-17-0.1s-8.9 1.3-13 6c-4.1 4.7-17.7 17.3-17.7 42 0 24.7 18.2 48.7 20.7 52.1 2.5 3.4 36 55.1 87.1 75.2 51.1 20.1 51.1 13.4 60.4 12.6 9.3-.8 30.2-12.3 34.5-24.3 4.3-12 .4-22.2-3.9-24.2-4.3-2-17.7-8.1-25.9-11.3z"/>
+            </svg>
+            WhatsApp
+        </a>
+
+        <!-- Facebook -->
+        <a class="link facebook" href="https://facebook.com/tonprofil" target="_blank">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path fill="white" d="M22.675 0H1.325C.593 0 0 .593 0 1.325v21.351C0 23.406.593 24 1.325 24h11.495v-9.294H9.691v-3.622h3.129V8.413c0-3.1 1.893-4.788 4.659-4.788 1.325 0 2.464.099 2.795.143v3.24l-1.918.001c-1.504 0-1.795.715-1.795 1.763v2.313h3.587l-.467 3.622h-3.12V24h6.116C23.406 24 24 23.406 24 22.676V1.325C24 .593 23.406 0 22.675 0z"/>
+            </svg>
+            Facebook
+        </a>
+
+        <!-- YouTube -->
+        <a class="link youtube" href="https://youtube.com/@tonprofil" target="_blank">
+            <svg viewBox="0 0 576 512" xmlns="http://www.w3.org/2000/svg">
+                <path fill="white" d="M549.655 124.083c-6.281-23.65-24.78-42.297-48.137-48.505C456.666 64 288 64 288 64s-168.666 0-213.518 11.578c-23.357 6.208-41.856 24.855-48.137 48.505C16 168.913 16 256 16 256s0 87.087 10.345 131.917c6.281 23.65 24.78 42.297 48.137 48.505C119.334 448 288 448 288 448s168.666 0 213.518-11.578c23.357-6.208 41.856-24.855 48.137-48.505C560 343.087 560 256 560 256s0-87.087-10.345-131.917zM232 336V176l142 80-142 80z"/>
+            </svg>
+            YouTube
+        </a>
+
+    </div>
+</div>
+
+</body>
+</html>
